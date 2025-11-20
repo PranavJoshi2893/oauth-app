@@ -1,0 +1,22 @@
+<div class="wrapper">
+    <form class="form" [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+        <mat-form-field appearance="outline">
+            <mat-label>Email</mat-label>
+            <input matInput type="email" placeholder="example@email.com" formControlName="email">
+        </mat-form-field>
+        <mat-form-field appearance="outline">
+            <mat-label>Password</mat-label>
+            <input matInput type="password" placeholder="Password" formControlName="password">
+        </mat-form-field>
+        <div class="btn-container">
+            <mat-checkbox>Remeber Me</mat-checkbox>
+            <a matButton>Forget Password?</a>
+        </div>
+        <button matButton="filled" type="submit">Log In</button>
+    </form>
+    <mat-divider class="divider"></mat-divider>
+    <div class="signup-btn-section">
+        <p>Don't have an account?</p>
+        <a matButton routerLink="/signup" target="_self">Sign up</a>
+    </div>
+</div>
